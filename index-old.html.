@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونتي - أهمية التكنولوجيا</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f8;
+            color: #333;
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: #245b83;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #183d59;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        main {
+            width: 90%;
+            margin: 25px auto;
+        }
+
+        article {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        aside {
+            background-color: #e1edf5;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        h2, h3 {
+            color: #245b83;
+        }
+
+        figure {
+            text-align: center;
+        }
+
+        figure img {
+            width: 90%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        figcaption {
+            color: #666;
+        }
+
+        blockquote {
+            background-color: #eaf3fa;
+            padding: 15px;
+            border-right: 5px solid #245b83;
+        }
+
+        iframe {
+            width: 100%;
+            max-width: 560px;
+            height: 315px;
+            border: none;
+        }
+
+        footer {
+            background-color: #183d59;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: #b8e0ff;
+        }
+
+        address {
+            font-style: normal;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>مدونتي الإلكترونية</h1>
+        <p>أفكار ومعلومات عن التكنولوجيا الحديثة</p>
+    </header>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#article">المقالة</a>
+        <a href="#benefits">الفوائد</a>
+        <a href="#contact">اتصل بنا</a>
+    </nav>
+
+    <main>
+
+        <article id="article">
+
+            <header>
+                <h2>أهمية التكنولوجيا في حياتنا اليومية</h2>
+                <p>إعداد: رنا أبو فول</p>
+                <p>
+                    تاريخ النشر:
+                    <time datetime="2026-11-27">
+                        27 نوفمبر 2026
+                    </time>
+                </p>
+            </header>
+
+            <p>
+                أصبحت التكنولوجيا جزءًا أساسيًا من حياتنا اليومية،
+                حيث ساهمت في تسهيل الكثير من الأعمال وتوفير الوقت
+                والجهد، وأصبحت وسيلة مهمة للتواصل والتعلم والعمل.
+            </p>
+
+            <figure>
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+                    alt="شخص يستخدم جهاز الحاسوب">
+                <figcaption>
+                    التكنولوجيا تساعد الإنسان في إنجاز أعماله اليومية.
+                </figcaption>
+            </figure>
+
+            <section>
+                <h3>مفهوم التكنولوجيا</h3>
+                <p>
+                    التكنولوجيا هي استخدام المعرفة والوسائل الحديثة
+                    لتطوير الأدوات والخدمات وحل المشكلات التي تواجه
+                    الإنسان في مختلف مجالات الحياة.
+                </p>
+            </section>
+
+            <section id="benefits">
+                <h3>أهم فوائد التكنولوجيا</h3>
+
+                <ul>
+                    <li>تسهيل التواصل بين الأشخاص.</li>
+                    <li>توفير المعلومات بسرعة وسهولة.</li>
+                    <li>تطوير التعليم والتعلم الإلكتروني.</li>
+                    <li>تسهيل إنجاز الأعمال والمعاملات.</li>
+                    <li>المساعدة في تطوير الخدمات الصحية.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>تأثير التكنولوجيا على المجتمع</h3>
+
+                <p>
+                    ساعدت التكنولوجيا على تطور المجتمعات في مجالات
+                    التعليم والاقتصاد والاتصالات، كما أتاحت فرصًا
+                    جديدة للعمل والإبداع وتبادل المعرفة.
+                </p>
+            </section>
+
+            <blockquote>
+                التكنولوجيا ليست مجرد أدوات نستخدمها،
+                بل وسيلة تساعدنا على بناء مستقبل أفضل.
+                <cite>مقولة توعوية</cite>
+            </blockquote>
+
+            <section>
+                <h3>فيديو عن التكنولوجيا</h3>
+
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/UB1O30fR-EE"
+                    title="فيديو تعليمي عن التكنولوجيا والويب"
+                    allowfullscreen>
+                </iframe>
+            </section>
+
+            <section>
+                <h3>أسئلة شائعة</h3>
+
+                <details>
+                    <summary>هل التكنولوجيا مهمة في التعليم؟</summary>
+                    <p>
+                        نعم، تساعد التكنولوجيا في الوصول إلى
+                        المعلومات واستخدام وسائل تعليمية متنوعة.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>هل للتكنولوجيا سلبيات؟</summary>
+                    <p>
+                        نعم، قد يؤدي الاستخدام المفرط لها إلى
+                        إضاعة الوقت وتقليل التواصل المباشر.
+                    </p>
+                </details>
+            </section>
+
+        </article>
+
+        <aside>
+            <h2>عن المدونة</h2>
+
+            <p>
+                مدونة تعليمية تهدف إلى نشر المعرفة
+                والتعريف بأهمية التكنولوجيا في حياتنا.
+            </p>
+
+            <h3>موضوعات أخرى</h3>
+
+            <ul>
+                <li>التعليم الإلكتروني.</li>
+                <li>الذكاء الاصطناعي.</li>
+                <li>الأمن الرقمي.</li>
+                <li>التجارة الإلكترونية.</li>
+            </ul>
+
+            <h3>نصيحة</h3>
+
+            <p>
+                استخدم التكنولوجيا بطريقة إيجابية
+                واستفد من إمكاناتها في تطوير مهاراتك.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+
+        <address>
+            للتواصل:
+            <a href="mailto:info@example.com">
+                info@example.com
+            </a>
+        </address>
+
+        <p>جميع الحقوق محفوظة © 2026</p>
+
+        <a href="#home">العودة إلى الأعلى</a>
+
+    </footer>
+
+</body>
+</html>
