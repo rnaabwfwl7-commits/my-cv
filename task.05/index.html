@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechLaunch - منصة تطوير الويب</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #222;
+            line-height: 1.8;
+        }
+
+        header {
+            background: #101d36;
+            color: white;
+            padding: 25px 8%;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #4caf50;
+            font-size: 32px;
+        }
+
+        nav {
+            background: #1c2d4d;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #4caf50;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: linear-gradient(135deg, #14213d, #263f66);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            color: #4caf50;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #14213d;
+            font-size: 27px;
+        }
+
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .profile {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 15px;
+            display: block;
+            border: 3px solid #4caf50;
+        }
+
+        .card h3 {
+            color: #14213d;
+            margin-bottom: 5px;
+        }
+
+        .job {
+            color: #4caf50;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        footer {
+            background: #101d36;
+            color: white;
+            padding: 40px 8% 15px;
+            margin-top: 50px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        footer h3 {
+            color: #4caf50;
+            margin-bottom: 15px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin-bottom: 8px;
+        }
+
+        footer a {
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #4caf50;
+        }
+
+        .social a {
+            display: inline-block;
+            margin-left: 10px;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid #40506b;
+            padding-top: 15px;
+            margin-top: 30px;
+            color: #ccc;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .hero h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TechLaunch</h1>
+        <p>منصتك الحديثة لتطوير الويب</p>
+    </header>
+
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#features">المميزات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#docs">التوثيق</a>
+        <a href="#blog">المدونة</a>
+        <a href="#about">من نحن</a>
+    </nav>
+
+    <section class="hero">
+        <h2>مرحباً بك في TechLaunch</h2>
+        <p>
+            منصة حديثة لتطوير الويب، صُممت للمطورين
+            الذين يهتمون بالسرعة والأمان والبساطة.
+        </p>
+    </section>
+
+    <main class="container">
+
+        <section id="features">
+            <h2 class="section-title">آراء عملائنا</h2>
+
+            <div class="testimonials">
+
+                <div class="card">
+                    <img
+                        class="profile"
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300"
+                        alt="صورة سارة جونسون">
+
+                    <h3>سارة جونسون</h3>
+                    <div class="job">المديرة التقنية، TechCorp</div>
+
+                    <p>
+                        "أفضل تجربة تطوير مررت بها.
+                        مرتبة، سهلة الفهم، وقوية."
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img
+                        class="profile"
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300"
+                        alt="صورة أحمد حسن">
+
+                    <h3>أحمد حسن</h3>
+                    <div class="job">كبير المطورين، StartupXYZ</div>
+
+                    <p>
+                        "نقلنا بنيتنا التقنية كاملة خلال
+                        عطلة نهاية أسبوع واحدة. توثيق رائع!"
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img
+                        class="profile"
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300"
+                        alt="صورة ماريا غارسيا">
+
+                    <h3>ماريا غارسيا</h3>
+                    <div class="job">المؤسِّسة، WebFlow</div>
+
+                    <p>
+                        "منصة رائعة وسهلة الاستخدام،
+                        ساعدتنا على تطوير أعمالنا بسرعة."
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="about" style="margin-top:50px; text-align:center;">
+            <h2 class="section-title">من نحن</h2>
+
+            <p>
+                TechLaunch منصة حديثة لتطوير الويب،
+                صُممت للمطورين الذين يهتمون بالسرعة
+                والأمان والبساطة. تأسست عام 2024.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h3>TechLaunch</h3>
+                <p>
+                    منصة حديثة لتطوير الويب وتقديم
+                    أفضل تجربة للمطورين.
+                </p>
+            </div>
+
+            <div>
+                <h3>روابط سريعة</h3>
+
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#features">المميزات</a></li>
+                    <li><a href="#pricing">الأسعار</a></li>
+                    <li><a href="#docs">التوثيق</a></li>
+                    <li><a href="#blog">المدونة</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>تواصل معنا</h3>
+
+                <div class="social">
+                    <a href="https://twitter.com">Twitter</a>
+                    <a href="https://github.com">GitHub</a>
+                    <a href="https://linkedin.com">LinkedIn</a>
+                    <a href="https://discord.com">Discord</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                © 2026 TechLaunch. جميع الحقوق محفوظة.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
