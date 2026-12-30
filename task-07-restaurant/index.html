@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cuisine | مطعم لا كوزين</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #faf8f4;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #202b25;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 27px;
+            color: #d6b36a;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d6b36a;
+        }
+
+        .hero {
+            min-height: 400px;
+            background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+            url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: #e3c47d;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-top: 12px;
+        }
+
+        section {
+            padding: 60px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #26382d;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,.1);
+            transition: .3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .food-info {
+            padding: 20px;
+        }
+
+        .food-info h3 {
+            color: #26382d;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            display: block;
+            color: #b28a3c;
+            font-size: 21px;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        .about {
+            background: #eee9df;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .feature {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,.08);
+        }
+
+        .feature h3 {
+            color: #26382d;
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            text-align: center;
+            background: #eee9df;
+        }
+
+        footer {
+            background: #202b25;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">La Cuisine</div>
+
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#menu">قائمة الطعام</a>
+            <a href="#about">قصتنا</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div>
+            <h1>مرحبًا بكم في La Cuisine</h1>
+            <p>نكهات مميزة وتجربة طعام لا تُنسى</p>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2 class="section-title">قائمة الطعام</h2>
+
+        <div class="menu">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d"
+                     alt="ستيك ريب آي مشوي">
+                <div class="food-info">
+                    <h3>ستيك ريب آي مشوي</h3>
+                    <p>لحم بقري معتّق فاخر، مشوي بإتقان ويُقدَّم مع خضار محمّصة وزبدة الأعشاب.</p>
+                    <span class="price">$34.99</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601"
+                     alt="معكرونة بالكمأة">
+                <div class="food-info">
+                    <h3>معكرونة بالكمأة (ترافل)</h3>
+                    <p>فيتوتشيني مصنوعة يدويًا بصلصة كريمة الكمأة السوداء ورقائق جبنة البارميزان.</p>
+                    <span class="price">$22.99</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288"
+                     alt="سلمون محمّر">
+                <div class="food-info">
+                    <h3>سلمون محمّر في المقلاة</h3>
+                    <p>سلمون أطلسي بصلصة الليمون والشبت، مع الهليون وأرز الكينوا.</p>
+                    <span class="price">$28.99</span>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c"
+                     alt="كيكة الشوكولاتة">
+                <div class="food-info">
+                    <h3>كيكة الشوكولاتة الذائبة (لافا كيك)</h3>
+                    <p>كيكة شوكولاتة غنية بقلب ذائب، تُقدَّم مع آيس كريم الفانيلا.</p>
+                    <span class="price">$10.99</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">قصتنا</h2>
+
+        <p>
+            تأسس مطعم لا كوزين عام 2015، ليجمع بين النكهات التقليدية
+            وتقنيات الطهي الحديثة. يتمتع رئيس الطهاة بخبرة تزيد عن
+            20 عامًا في عالم الطهي. نحرص على استخدام مكونات طازجة
+            من مزارع محلية واتباع ممارسات مستدامة لتقديم تجربة
+            طعام مميزة لضيوفنا.
+        </p>
+
+        <div class="features">
+
+            <div class="feature">
+                <h3>🌿 مكونات طازجة</h3>
+                <p>مكونات محلية طازجة وعالية الجودة.</p>
+            </div>
+
+            <div class="feature">
+                <h3>👨‍🍳 طاهٍ متميز</h3>
+                <p>طاهٍ حائز على جوائز وخبرة واسعة.</p>
+            </div>
+
+            <div class="feature">
+                <h3>✨ أجواء مريحة</h3>
+                <p>أجواء دافئة ومريحة لجميع الزوار.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🍽️ قاعات خاصة</h3>
+                <p>قاعات خاصة لتناول الطعام والمناسبات.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">تواصل معنا</h2>
+        <p>يسعدنا استقبالكم في مطعم لا كوزين.</p>
+        <p>نتمنى لكم تجربة طعام رائعة!</p>
+    </section>
+
+    <footer>
+        <p>© 2026 La Cuisine Restaurant - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
